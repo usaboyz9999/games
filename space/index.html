@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- الرابط /space بلا شرطة يجعل المتصفح يبحث عن الملفات في المجلد الرئيسي -->
+<script>if (/\/space$/i.test(location.pathname)) history.replaceState(history.state, '', location.pathname + '/' + location.search);</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>نبض الأرض</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="tags"></div>
+
+<div id="hud" hidden>
+  <header>
+    <button id="back" class="sq" aria-label="خروج">✕</button>
+    <div class="goal"><small>المهمة</small><b id="goal"></b></div>
+    <button id="mute" class="sq" aria-label="الإعدادات">⚙️</button>
+  </header>
+  <div class="side"><button id="mapbtn" class="sq" aria-label="الخريطة">🗺️</button><button id="cam" class="sq" aria-label="تدوير الكاميرا">🎥</button></div>
+  <div id="inv"></div>
+  <footer>
+    <button data-who="salem" class="who"><i>👨‍🔧</i><b>سالم</b><small>يصلح</small></button>
+    <button data-who="noura" class="who"><i>👩‍🔬</i><b>نورة</b><small>تكشف</small></button>
+    <span></span>
+    <button id="scan" class="round scan" hidden>📡<small>مسح</small></button>
+    <button id="hint" class="round">💡<small>تلميح</small></button>
+  </footer>
+</div>
+
+<div id="talk" hidden><b></b><p></p><small>اضغط للمتابعة ◂</small></div>
+<div id="toast"></div>
+<div id="joy" hidden><i></i></div>
+<div id="edge" hidden><i>➤</i><small></small></div>
+<div id="modal" hidden></div>
+
+<div id="start">
+  <div class="title"><small>الفصل الأول: مركز الإطلاق</small><h1>نبض الأرض</h1><p>انقطعت الطاقة، وتوقف «الحارس»، والعاصفة الشمسية تقترب.</p></div>
+  <div id="loading"><span>جاري تجهيز المركز...</span><em><i id="bar"></i></em></div>
+  <button id="go" class="gold" disabled>لحظة...</button>
+  <button id="new" class="ghost" hidden>ابدأ من جديد</button>
+</div>
+
+<script src="models/salem.js"></script>
+<script src="models/noura.js"></script>
+<script src="models/qaed.js"></script>
+<script src="models/animm.js"></script>
+<script src="models/animf.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

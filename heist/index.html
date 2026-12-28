@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- الرابط /heist بلا شرطة يجعل المتصفح يبحث عن الملفات في المجلد الرئيسي -->
+<script>if (/\/heist$/i.test(location.pathname)) history.replaceState(history.state, '', location.pathname + '/' + location.search);</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>ليلة الجوهرة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud" hidden>
+  <header>
+    <button id="quit" class="sq" aria-label="القائمة">✕</button>
+    <div class="speed">السرعة <b id="fps">–</b></div>
+    <button id="quality" class="pill">الجودة: <b></b></button>
+  </header>
+  <div class="side"><button id="eye" class="sq" aria-label="تبديل المنظور">👁️</button><button id="mute" class="sq" aria-label="الصوت">🔊</button></div>
+  <footer>
+    <button id="act" class="round main" hidden><i>🚪</i><b></b></button>
+    <button id="run" class="round">🏃<b>ركض</b></button>
+  </footer>
+</div>
+
+<div id="joy" hidden><i></i></div>
+
+<div id="menu">
+  <button id="exit" class="sq" aria-label="رجوع">✕</button>
+  <div class="title"><small>عينة الشكل والحركة</small><h1>ليلة الجوهرة</h1></div>
+  <div class="bottom">
+    <div id="loading"><span>جاري تجهيز الحي...</span><em><i id="bar"></i></em></div>
+    <button id="go" class="gold" hidden>ابدأ الجولة</button>
+    <p class="how">الجوال: اسحب بيسار الشاشة للمشي، وبيمينها للنظر.<br>الكمبيوتر: WASD للمشي، و Shift للركض، ومسافة للباب، و V للمنظور.</p>
+    <p class="credits">السيارة: Car Concept من Khronos glTF Sample Assets برخصة CC BY 4.0 (بعد تغيير الطلاء). القطع والخامات: Poly Haven (CC0). الشخصية: Microsoft Rocketbox (MIT).</p>
+  </div>
+</div>
+
+<script src="models/car.js"></script>
+<script src="models/player.js"></script>
+<script src="models/animm.js"></script>
+<script src="models/lamp.js"></script>
+<script src="models/bench.js"></script>
+<script src="models/bin.js"></script>
+<script src="models/hydrant.js"></script>
+<script src="models/plant.js"></script>
+<script src="models/planter.js"></script>
+<script src="models/bag.js"></script>
+<script src="models/boxx.js"></script>
+<script src="models/shelf.js"></script>
+<script src="models/utility.js"></script>
+<script src="models/vase.js"></script>
+<script src="models/power.js"></script>
+<script src="models/tex.js"></script>
+<script src="models/sky.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
